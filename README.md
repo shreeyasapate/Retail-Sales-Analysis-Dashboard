@@ -158,4 +158,4 @@ Your Name : Shreeya Sapate
 
 GitHub :https://github.com/shreeyasapate
 
-LinkedIn:https://github.com/shreeyasapate
+LinkedIn:shreeyasapate
